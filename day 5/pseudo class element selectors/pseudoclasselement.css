@@ -1,0 +1,46 @@
+/* .c1{
+    background-color: aqua;
+    color: red;
+    cursor: -webkit-grab;
+}
+.c1:hover{
+    background-color: cadetblue;
+    color:green;
+} */
+
+/* a:link{
+    color: black;
+}
+a:visited{
+    color: green;
+}
+a:active{
+    color:black;
+} */
+/* 
+input:checked{
+    background-color: yellow; 
+    accent-color: red
+    ;
+} */
+
+/* input:focus{
+    color: red;
+} */
+
+/* input:disabled{
+    border: 2px solid orange;
+    background-color: pink;
+    height: 200px;
+    width: 100%;
+} */
+
+/* div>:first-child{
+    color: red;
+}
+div>:last-child{
+    color: pink;
+}
+div>:nth-child(5){
+    color: greenyellow;
+} */

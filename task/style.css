@@ -1,0 +1,112 @@
+*{
+margin: 0%;
+padding: 0%;
+box-sizing: border-box;
+
+}
+nav{
+    border: 0px solid;
+    height: 30px;
+    background-color: black;
+    color: white;
+    padding: 5px;
+}
+.c2{
+    margin-left: 60px;
+    margin-top: -18px;
+}
+.c3{
+    margin-left: 120px;
+    margin-top: -18px;
+}
+.c4{
+    margin-left: 180px;
+    margin-top: -18px;
+}
+.c5{
+    margin-left: 270px;
+    margin-top: -18px;
+}
+section{
+    border: 0px solid;
+    height: 500px;
+    background-image: url("https://www.w3schools.com/w3images/chicago.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.p1{
+    text-align: center;
+    color: white;
+    padding-top: 430px;
+}
+p{
+   text-align: center;
+   color: white; 
+}
+h1{
+    text-align: center;
+}
+#i1{
+    margin-left: 550px;
+}
+.c6{
+    border: 0px solid;
+    height: 100px;
+    width: 550px;
+    margin-left: 300px;
+}
+#p2{
+    text-align: center na mari;
+    color: black;
+    font-size:smaller 
+}
+table{
+    border: 0px solid;
+    height: 200px;
+    width:480px;
+    margin-left: 370px;
+}
+/* .td11{
+    background-image: url("https://www.w3schools.com/w3images/bandmember.jpg");
+} */
+
+.img1{
+    height: 100px;
+}
+.img2{
+    height: 100px;
+}
+.img3{
+    height: 100px;
+}
+.div1{
+    border: 2px solid;
+    height: 700px;
+    width: 100%;
+    background-color: black;
+}
+.dh1{
+    color: white;
+    text-align: center;
+    letter-spacing: 5px;
+    margin-top: 50px;
+}
+.di1{
+    color: white;
+    margin-left: 500px;
+}
+.dint1{
+    width: 600px;
+    height: 30px;
+    margin-left: 300px;
+}
+.dint2{
+    width: 600px;
+    height: 30px;
+    margin-left: 300px;
+}
+.dint3{
+    width: 600px;
+    height: 30px;
+    margin-left: 300px;
+}

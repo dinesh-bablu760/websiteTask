@@ -1,0 +1,19 @@
+/* ul h1{
+    border: 2px solid;
+    background-color: aqua;
+    list-style: none;
+
+} */
+ /* div>section{
+    background-color: aqua;
+    color: red;
+ } */
+  /* div+main{
+    background-color: aqua;
+  }
+  main+main{
+    background-color: yellowgreen;
+  } */
+div~main{
+    background-color: pink;
+}   

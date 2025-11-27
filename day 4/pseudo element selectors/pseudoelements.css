@@ -1,0 +1,41 @@
+/* div::selection{
+    background-color: cadetblue;
+    color: red;
+}
+*::selection{
+   background-color: cadetblue;
+    color: red;   
+} */
+
+/* input::placeholder{
+    background: aqua;
+    color: red;
+    font-size: 25px ;
+} */
+
+ /* div::first-letter{
+    color: red;
+    font-size: 20px;
+ } */
+/* 
+ div::first-line{
+    color: green;
+ } */
+
+/* div::before{
+    content: 'hello bablu ';
+    color: red;
+} 
+div::after{
+    content: 'bablu patel';
+    color: blue;
+} */
+li::marker{
+    content: '🍨';
+}
+li+li::marker{
+    content: '🍫';
+}
+li+li+li::marker{
+    content: '🍛';
+}
